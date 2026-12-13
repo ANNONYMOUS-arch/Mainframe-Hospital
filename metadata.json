@@ -1,0 +1,6 @@
+{
+  "name": "Mainframe Hospital",
+  "description": "Official healthcare website preview for Mainframe Hospital at 5/7 Oribanwa Phase 1 Road, off Eputu Town, Lagos 105101, Nigeria. Call 0816 932 3307 for enquiries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
